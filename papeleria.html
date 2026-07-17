@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SILESI STORE | Papelería</title>
+
+    <!-- Fuentes externas (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Íconos externos (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+
+        <div class="shipping-banner">
+            <span>🚚 Recojo en tienda 🚚</span>
+        </div>
+
+        <div class="main-header">
+
+            <div class="header-icon search-icon" role="button" aria-label="Buscar">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path fill="none" stroke="#4a4a4a" stroke-width="2.5"
+                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                </svg>
+            </div>
+
+            <a href="index.html" class="logo-container" style="text-decoration:none;">
+                <span class="logo-pink">SILESI</span>
+                <span class="logo-blue">STORE</span>
+            </a>
+
+            <div class="header-icon cart-icon" role="button" aria-label="Carrito de compras">
+                <svg viewBox="0 0 24 24" width="28" height="28">
+                    <path fill="none" stroke="#4a4a4a" stroke-width="2"
+                        d="M3 3h2l.4 2M5.4 5h15.4l-1.5 9H6.4L4 4"/>
+                    <circle cx="9" cy="20" r="1" fill="#4a4a4a"/>
+                    <circle cx="17" cy="20" r="1" fill="#4a4a4a"/>
+                </svg>
+                <span class="cart-badge">0</span>
+            </div>
+
+        </div>
+
+        <!-- ===== NAV (menú responsivo tipo hamburguesa, controlado por JS) ===== -->
+        <nav class="navbar" aria-label="Menú principal" id="navbar">
+            <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mochilas.html">Mochilas</a></li>
+                <li><a href="mundo-kawaii.html">Mundo kawaii</a></li>
+                <li><a href="papeleria.html" class="active">Papelería</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="campanas.html">Campañas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="section-title">Papelería</h1>
+        <p class="section-subtitle">Organizadores, cuadernos y accesorios de escritorio.</p>
+
+        <section class="products-container" aria-label="Productos de papelería">
+            <article class="product-card">
+                <img src="Fotos/Cuaderno infinito.jpeg" alt="Cuaderno infinito con tapa transparente">
+                <div class="product-info">
+                    <h3>Cuaderno Infinito</h3>
+                    <p>Sujetador metálico, tapa transparente.</p>
+                    <span>S/ 10.00</span>
+                    <button class="btn-ver-detalle" type="button">Ver detalle</button>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="Fotos/Organizador Joyero.jpeg" alt="Organizador joyero de madera MDF">
+                <div class="product-info">
+                    <h3>Organizador joyero</h3>
+                    <p>Material MDF, presentación en caja.</p>
+                    <span>S/ 20.00</span>
+                    <button class="btn-ver-detalle" type="button">Ver detalle</button>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="Fotos/Mueble.jpeg" alt="Organizador de PVC de varios colores">
+                <div class="product-info">
+                    <h3>Organizador</h3>
+                    <p>Material PVC, variedad de colores.</p>
+                    <span>S/ 27.00</span>
+                    <button class="btn-ver-detalle" type="button">Ver detalle</button>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="Fotos/Engrapadoras.jpeg" alt="Engrapadoras de colores">
+                <div class="product-info">
+                    <h3>Engrapadoras</h3>
+                    <p>Variedad de colores.</p>
+                    <span>S/ 7.00</span>
+                    <button class="btn-ver-detalle" type="button">Ver detalle</button>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="Fotos/Organizador Acrilico.jpeg" alt="Organizador acrílico con dos cajones">
+                <div class="product-info">
+                    <h3>Organizador Acrílico</h3>
+                    <p>2 cajones y divisiones con variedad de colores.</p>
+                    <span>S/ 12.00</span>
+                    <button class="btn-ver-detalle" type="button">Ver detalle</button>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="Fotos/Cintas adhesivas.jpeg" alt="Cintas adhesivas decorativas">
+                <div class="product-info">
+                    <h3>Cintas Adhesivas</h3>
+                    <p>Variedad de colores.</p>
+                    <span>S/ 8.00</span>
+                    <button class="btn-ver-detalle" type="button">Ver detalle</button>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="Fotos/Notas adhesivas.jpeg" alt="Notas adhesivas de varios diseños">
+                <div class="product-info">
+                    <h3>Notas Adhesivas</h3>
+                    <p>Variedad de diseños.</p>
+                    <span>S/ 9.00</span>
+                    <button class="btn-ver-detalle" type="button">Ver detalle</button>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="Fotos/Planificador diario.jpeg" alt="Planificador diario de escritorio">
+                <div class="product-info">
+                    <h3>Planificador diario</h3>
+                    <p>Diferentes diseños.</p>
+                    <span>S/ 5.50</span>
+                    <button class="btn-ver-detalle" type="button">Ver detalle</button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- ===== MODAL / VENTANA FLOTANTE DE PRODUCTO ===== -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar">&times;</button>
+            <img src="" alt="" id="modalImg">
+            <div class="modal-content">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDesc"></p>
+                <span id="modalPrice"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="shopify-footer">
+        <div class="footer-container">
+
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <div class="bag-icon">S</div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>SILESI</h3>
+                    <ul>
+                        <li><a href="#">¿Qué es SILESI?</a></li>
+                        <li><a href="#">SILESI</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Recursos</h3>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Atención al cliente</h3>
+                    <ul>
+                        <li><a href="#">Centro de ayuda de SILESI</a></li>
+                        <li><a href="#">Foro de la comunidad</a></li>
+                        <li><a href="#">Estado del servicio</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <div class="language-selector">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>Español</span>
+                        <i class="fa-solid fa-chevron-down arrow"></i>
+                    </div>
+                    <ul class="legal-links">
+                        <li><a href="#">Términos del Servicio</a></li>
+                        <li><a href="#">Legal</a></li>
+                        <li><a href="#">Política de privacidad</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
